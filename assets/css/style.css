@@ -1,0 +1,54 @@
+body {
+    background-color: #e6e2ee;
+    font-family: Calibri, sans-serif;
+    border: 2px solid #A076F9;
+    padding: 30px;
+    margin: 30px;
+}
+
+.contenedor {
+    background-color: #363788;
+    border: #363788 2px solid;
+    padding: 10px;
+    text-align: center;
+}
+
+.titulo {
+    color: #dfdff3;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.foto {
+    border-radius: 50%;
+    border: 2px solid #A076F9;
+    margin-bottom: 10px;
+}
+
+.contenido {
+    background-color: #363788;
+    color: aliceblue;
+    border: 2px solid #A076F9;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.texto {
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 1.6;
+}
+
+.sub-texto {
+    color: #A076F9;
+    font-size: 20px;
+    font-style: normal;
+}
+
+.descripcion {
+    color: #D7BBF5;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* ESTO ES UN COMENT */
